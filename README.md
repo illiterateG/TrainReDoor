@@ -43,4 +43,4 @@ Version 1.2.0 has completed in-game acceptance and stability validation, as conf
 
 ## Language and license
 
-English is the primary documentation and source-comment language, followed by Japanese and Simplified Chinese. Meaningful source comments use English first and Japanese next. The project remains under the [MIT License](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md).
+English is the primary documentation and source-comment language, followed by Japanese and Simplified Chinese. Meaningful source comments use English first and Japanese next. The project's own work is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) from this licensing change onward. Previously released MIT-licensed versions retain their original terms. See [third-party notices](THIRD_PARTY_NOTICES.md).

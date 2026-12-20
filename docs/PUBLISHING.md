@@ -23,7 +23,7 @@ For the prepared Paradox directory, Properties contains publication metadata and
 
 ## GitHub source repository
 
-The existing GitHub repository is public. Upload the reviewed source tree and approved release assets. Keep the English README as the default; link Japanese next and Chinese third. Preserve the MIT license.
+The existing GitHub repository is public. Upload the reviewed source tree and approved release assets. Keep the English README as the default; link Japanese next and Chinese third. Include the [MIT + NO CLAUDE License (MITNC-1.0)](../LICENSE) in new distributions and preserve third-party notices.
 
 The repository includes source, build scripts, configuration examples, synthetic fixtures, documentation and preview images. Exclude bin, obj, artifacts, Library, Temp, PID/cache files, game/Unity/compiler binaries, credentials, local logs and model archives. Git ignore patterns and the source package cleanup cover these generated paths.
 

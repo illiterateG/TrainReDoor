@@ -4,7 +4,7 @@ English is the primary language for source comments, public logs and documentati
 
 Use generic train examples and public bone conventions. Do not add brand/vehicle-name whitelists, personal workflow history, private paths or game binaries. Label synthetic fixtures as synthetic and never describe them as imported model or gameplay evidence.
 
-Run official build/post-processing, tests, local validation and packaging. Changes to boarding, axes or timing also require separately recorded gameplay checks. Contributions use the project's MIT license.
+Run official build/post-processing, tests, local validation and packaging. Changes to boarding, axes or timing also require separately recorded gameplay checks. New contributions use the project's [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
 
 日本語：ソースコメント・ログ・主文書は英語を優先し、意味のあるコメントの直後に日本語を追加してください。識別子と JSON キーは英語のまま維持します。汎用の例を使用し、合成ケースを実モデル検証と表現しないでください。
 

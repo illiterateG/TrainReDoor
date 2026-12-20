@@ -8,7 +8,7 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <Version>1.2.1</Version>
     <Description>Shared opt-in sliding-door controller for Cities: Skylines II train assets.</Description>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PublishConfigurationPath>Properties/PublishConfiguration.xml</PublishConfigurationPath>
     <CSIIToolPath Condition="'$(CSIIToolPath)' == ''">$([System.Environment]::GetEnvironmentVariable('CSII_TOOLPATH'))</CSIIToolPath>
     <CSIIToolPath Condition="'$(CSIIToolPath)' == ''">$([System.Environment]::GetEnvironmentVariable('CSII_TOOLPATH', 'EnvironmentVariableTarget.User'))</CSIIToolPath>
@@ -23,6 +23,7 @@
     <LocalModsPath>$(MSBuildProjectDirectory)/../../artifacts/staging</LocalModsPath>
   </PropertyGroup>
   <ItemGroup>
+    <None Include="../../LICENSE" Pack="true" PackagePath="" />
     <Compile Include="TrainReDoor.cs;DoorProtocol.cs" />
     <Reference Include="Game;Colossal.Core;Colossal.Collections;Colossal.IO.AssetDatabase;UnityEngine.CoreModule;Unity.Collections;Unity.Entities;Unity.Mathematics;System.Runtime.Serialization;System.Xml">
       <Private>false</Private>

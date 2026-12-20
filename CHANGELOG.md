@@ -1,5 +1,9 @@
 # Changelog
 
+## Licensing update — 2026-12-20
+
+- Adopt MIT + NO CLAUDE (MITNC-1.0) for the project's own work going forward. Previously published MIT-licensed versions retain their original terms; runtime code and version numbers are unchanged.
+
 ## 1.2.1 — 2026-11-22
 
 - Log each mesh and distinct set of resolved door bindings once per controller session. Rebuilt mesh entities with identical bindings no longer repeat the message.

@@ -26,7 +26,9 @@ $playerText = $publish.SelectSingleNode('/Publish/LongDescription').InnerText
 Check ($playerText -match 'How to use' -and $playerText -match '使い方' -and $playerText -match '使用方法') 'Player description includes English, Japanese and Chinese'
 Check ($playerText -notmatch 'RenderPrefab|JSON|None=0|synthetic|assembly|procedural|bone|ソース|合成|程序集|骨骼|蒙皮') 'Platform description stays player-facing'
 
-Check ((Get-Content -LiteralPath (Join-Path $RepoRoot 'LICENSE') -Raw) -match 'MIT License') 'MIT license is present'
+$licenseText = Get-Content -LiteralPath (Join-Path $RepoRoot 'LICENSE') -Raw
+Check ($licenseText -match 'SPDX-License-Identifier: LicenseRef-MITNC-1\.0' -and $licenseText -match 'NO CLAUDE EXCLUSION') 'MITNC-1.0 license is present'
+Check ($release.license -eq 'LicenseRef-MITNC-1.0' -and $project.Project.PropertyGroup.PackageLicenseFile -eq 'LICENSE') 'Project and release license metadata agree'
 Check (@($project.Project.Target | Where-Object Name -EQ 'RequireExplicitRemotePublish').Count -eq 1) 'Explicit remote-publish guard exists'
 $guard = @($project.Project.Target | Where-Object Name -EQ 'RequireExplicitRemotePublish')[0]
 Check ($guard.BeforeTargets -eq 'Publish;RunModPublisher' -and $guard.Error.Condition -match 'EnableRemotePublish') 'Guard precedes both publisher entry points'
